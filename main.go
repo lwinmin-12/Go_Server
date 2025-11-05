@@ -12,8 +12,6 @@ func main() {
 
 	http.Handle("/", fileServer)
 
-	http.Handle("/hello" , )
-	// http.Handle("/hello" , )
 
 	println("Server is running on 8000")
 
